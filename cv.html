@@ -48,7 +48,13 @@
     <div class="top-header-inner">
         <div class="site-mark">Salome Monthe Chemiat</div>
 
-        <nav class="top-links">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="top-links" id="primary-nav" aria-label="Primary navigation">
             <a href="index.html">Home</a>
             <a href="research.html">Research</a>
             <a href="teaching.html">Teaching</a>
@@ -71,13 +77,6 @@
     <h1>Salome Monthe Chemiat</h1>
     <p class="role">AI Research Fellow &amp; Teaching Fellow<br>Strathmore University</p>
 
-    <nav class="sidebar-nav">
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="teaching.html">Teaching</a>
-        <a class="active" href="cv.html">CV</a>
-        <a href="2026.html">2026 in Review</a>
-    </nav>
 
     <ul class="contact-list">
         <li><a href="mailto:schemiat@strathmore.edu">@ Email</a></li>
@@ -308,5 +307,6 @@
     }
   })();
 </script>
+<script src="nav.js" defer></script>
 </body>
 </html>
