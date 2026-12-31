@@ -111,12 +111,27 @@
                 </p>
 
                 <p class="research-question">
-                    <strong>Research interests:</strong>
-                    RAG system safety, retrieval evaluation, safety-aware information
-                    retrieval metrics, trustworthy NLP for clinical decision support,
-                    and neurosymbolic approaches to constraint-aware retrieval.
+                    How do we know that an AI system has retrieved the right
+                    evidence, and not just similar text? I study
+                    retrieval-augmented generation (RAG), and what happens when
+                    a passage is relevant to a question but unsafe to act on.
+                    My main example is maternal health.
                 </p>
 
+            </section>
+
+            <section>
+                <h2>Now</h2>
+                <p>
+                    January 2027: I am teaching &ldquo;When Relevance Isn&rsquo;t
+                    Enough: Evaluating Retrieval-Augmented AI Systems&rdquo; at
+                    Digital Scholarship Days 2027, University of Oslo Library.
+                </p>
+                <p>
+                    Here from the workshop? Welcome. You can
+                    <a href="#" id="email-link-now">email me</a> or read more
+                    about <a href="research.html">my research</a>.
+                </p>
             </section>
 
             <section>
@@ -163,14 +178,12 @@
                     </p>
 
                     <p>
-                        My current work has three strands: (1) MatSafe, a benchmark corpus
+                        My current work has two strands: (1) MatSafe, a benchmark corpus
                         covering five maternal health topics with a two-voice document
                         structure separating clinical guidelines from patient education
-                        materials; (2) safety-aware evaluation metrics, including unsafe@k
-                        and safety-gap measures, that make retrieval failures with clinical
-                        consequences visible; and (3) a utility-aware retrieval mechanism
-                        with a symbolic hard-constraint layer, designed to prevent unsafe
-                        documents from reaching the top of the ranking in the first place.
+                        materials; and (2) safety-aware evaluation metrics, including
+                        unsafe@k and safety-gap measures, that make retrieval failures with
+                        clinical consequences visible.
                     </p>
 
                     <p>
@@ -180,10 +193,6 @@
                 </div>
             </section>
 
-            <p class="footer-note">
-                Academic website for research, teaching, and PhD applications.
-            </p>
-
         </main>
     </div>
 </div>
@@ -191,10 +200,12 @@
   (function () {
     var u = "schemiat";
     var d = "strathmore.edu";
-    var link = document.getElementById("email-link");
-    if (link) {
-      link.href = "mailto:" + u + "@" + d;
-    }
+    ["email-link", "email-link-now"].forEach(function (id) {
+      var link = document.getElementById(id);
+      if (link) {
+        link.href = "mailto:" + u + "@" + d;
+      }
+    });
   })();
 </script>
 </body>

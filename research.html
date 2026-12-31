@@ -6,7 +6,7 @@
 
     <title>Research | Salome Monthe Chemiat | AI Research Fellow</title>
 
-    <meta name="description" content="Research of Salome Monthe Chemiat, AI Research Fellow at Strathmore University: RAG system safety, safety-aware retrieval evaluation, the MatSafe maternal health benchmark, and neurosymbolic constraint-aware retrieval for clinical decision support.">
+    <meta name="description" content="Research of Salome Monthe Chemiat, AI Research Fellow at Strathmore University: RAG system safety, safety-aware retrieval evaluation, the MatSafe maternal health benchmark, and trustworthy NLP for clinical decision support.">
 
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://chemiatsalome.github.io/research.html">
@@ -96,13 +96,19 @@
         dangerously wrong.
     </p>
 
+    <p class="research-question">
+        How do we know that an AI system has retrieved the right evidence,
+        and not just similar text? I study retrieval-augmented generation
+        (RAG), and what happens when a passage is relevant to a question but
+        unsafe to act on. My main example is maternal health.
+    </p>
+
     <p>
-        My work turns that observation into a research programme with three
+        My work turns that observation into a research programme with two
         connected strands: benchmark resources that make safety failures
-        measurable, evaluation metrics that quantify them, and retrieval
-        mechanisms designed to prevent them. The goal is retrieval evaluation
-        that treats patient safety as a first-class property rather than a
-        by-product of relevance.
+        measurable, and evaluation metrics that quantify them. The goal is
+        retrieval evaluation that treats patient safety as a first-class
+        property rather than a by-product of relevance.
     </p>
 
 </section>
@@ -114,10 +120,9 @@
     <ul class="inline-list">
         <li>RAG System Safety</li>
         <li>Retrieval Evaluation</li>
-        <li>Safety-Aware IR Metrics</li>
-        <li>Trustworthy Clinical NLP</li>
-        <li>Neurosymbolic AI</li>
+        <li>Safety-Aware Retrieval Metrics</li>
         <li>Benchmark Construction</li>
+        <li>Trustworthy AI in Health</li>
     </ul>
 
 </section>
@@ -131,44 +136,30 @@
         <h3>MatSafe: A Safety-Annotated Benchmark for Maternal Health Retrieval</h3>
 
         <p>
-            An ongoing project building a benchmark corpus for evaluating
-            retrieval safety in maternal health. MatSafe covers five clinical
-            topics &mdash; postpartum hemorrhage, hypertensive disorders and
-            pre-eclampsia, sepsis, intrapartum care, and postnatal care &mdash;
-            with a two-voice document structure that separates clinical
-            guidelines from patient education materials. Alongside the corpus,
-            I am developing safety-focused evaluation metrics, including
-            unsafe@k, unsafe@1, safe_precision@k, and safety_gap, which surface
-            retrieval failures with clinical consequences that standard
-            relevance metrics leave invisible.
+            MatSafe is a benchmark I am building to test whether retrieval
+            systems return safe evidence for maternal health questions, not
+            just relevant ones. It began with a failure in my own MSc system:
+            a question about heavy bleeding after birth brought back advice
+            on nutrition above emergency guidance. The benchmark now contains
+            8,683 annotated passages and 40 patient-style questions across
+            five clinical topics &mdash; postpartum hemorrhage, hypertensive
+            disorders and pre-eclampsia, sepsis, intrapartum care, and
+            postnatal care &mdash; with a two-voice document structure that
+            separates clinical guidelines from patient education materials.
+            Passages are annotated by people, not by fixed rules, so that
+            safety judgements reflect real clinical reasoning. Alongside the
+            corpus, I am developing safety-focused evaluation metrics,
+            including unsafe@k, unsafe@1, safe_precision@k, and safety_gap,
+            which surface retrieval failures with clinical consequences that
+            standard relevance metrics leave invisible.
         </p>
 
         <p class="meta">
-            Status: corpus assembly and text extraction. Built on a modular
-            Python pipeline (acquisition, extraction, cleaning, chunking,
-            tagging, embedding, retrieval, evaluation) with a registry-based
-            retrieval test harness.
-        </p>
-
-    </article>
-
-    <article class="section-card">
-
-        <h3>Utility-Aware Retrieval with Symbolic Safety Constraints</h3>
-
-        <p>
-            My proposed doctoral research direction: a retrieval mechanism that
-            learns document utility from downstream outcomes rather than
-            similarity alone. The design draws on pheromone-inspired signals
-            updated through Bayesian inference, combined with a neurosymbolic
-            hard-constraint layer that encodes clinical rules directly &mdash;
-            so that unsafe documents are excluded from top rankings by
-            construction, not by chance.
-        </p>
-
-        <p class="meta">
-            Status: design and formalisation, building on MatSafe as the
-            evaluation testbed.
+            Status: corpus and baselines built. Next: validation with
+            clinicians. I am now preparing this work for publication. Built
+            on a modular Python pipeline (acquisition, extraction, cleaning,
+            chunking, tagging, embedding, retrieval, evaluation) with a
+            registry-based retrieval test harness.
         </p>
 
     </article>

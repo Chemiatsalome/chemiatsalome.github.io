@@ -1,6 +1,6 @@
 
 MSc Computer Science (Distinction)  
-Research interests: Natural Language Processing, Retrieval-Augmented Generation (RAG), Neurosymbolic AI, AI for Health  
+Research interests: RAG system safety, retrieval evaluation, safety-aware retrieval metrics, benchmark construction, trustworthy AI in health  
 
 ---
 
@@ -14,24 +14,15 @@ My current work focuses on retrieval-augmented generation (RAG), particularly on
 
 ## Research Interests
 
-- Retrieval-Augmented Generation (RAG)  
-- Utility-aware and context-sensitive retrieval  
-- Neurosymbolic AI  
-- Natural Language Processing (NLP)  
-- AI for high-stakes domains (e.g., healthcare)  
+- RAG system safety  
+- Retrieval evaluation  
+- Safety-aware retrieval metrics  
+- Benchmark construction  
+- Trustworthy AI in health  
 
 ---
 
 ## Research Projects
-
-### Neurosymbolic RAG Prototype
-- Investigates limitations of similarity-based retrieval in RAG systems  
-- Introduces symbolic filtering and utility-based ranking  
-- Focused on maternal health decision-support scenarios  
-
-🔗 [View Project](https://github.com/Chemiatsalome/neurosymbolic-rag-demo)
-
----
 
 ### Alzheimer’s Predictive System
 - Symptom-based prediction using decision tree models  
@@ -46,7 +37,7 @@ My current work focuses on retrieval-augmented generation (RAG), particularly on
 
 My research aims to improve retrieval mechanisms in AI systems by moving beyond semantic similarity toward utility-aware, interpretable, and context-sensitive approaches.
 
-I am particularly interested in integrating neural retrieval with symbolic reasoning to improve the reliability of AI systems in high-stakes domains such as healthcare.
+I am particularly interested in building evaluation methods that can tell when a retrieved passage is relevant but unsafe, to improve the reliability of AI systems in high-stakes domains such as healthcare.
 
 ---
 
